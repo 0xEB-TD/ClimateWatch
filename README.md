@@ -1,4 +1,4 @@
-# Projet BTS - Suivi de température et d’humidité
+# Projet de fin d'étude - Suivi de température et d’humidité
 
 ## À quoi sert ce projet ?
 
